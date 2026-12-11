@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { Cpu, ExternalLink, Send } from "lucide-react";
+import { Code2, Cpu, ExternalLink, Globe, Send } from "lucide-react";
 
 import { Separator } from "@/components/ui/separator";
 import { useLanguage } from "@/lib/i18n/language";
@@ -71,20 +71,46 @@ export function SiteFooter() {
           </div>
         </div>
         <Separator className="my-6" />
-        <div className="flex flex-col sm:flex-row sm:items-center gap-2 sm:gap-6">
-          <a
-            href="https://t.me/TheMahdiDev"
-            target="_blank"
-            rel="noreferrer"
-            className="inline-flex items-center gap-1.5 text-xs text-emerald-400/90 hover:text-emerald-300 transition-colors"
-          >
-            <Send className="size-3.5" />
-            {t.footer.credit}
-            <span className="font-mono code-ltr" dir="ltr">
-              t.me/TheMahdiDev
-            </span>
-          </a>
-          <p className="text-xs text-muted-foreground">{t.footer.copyright}</p>
+        <div className="flex flex-col sm:flex-row sm:items-center gap-3 sm:gap-6">
+          <div className="flex flex-wrap items-center gap-x-4 gap-y-2">
+            <a
+              href="https://t.me/TheMahdiDev"
+              target="_blank"
+              rel="noreferrer"
+              className="inline-flex items-center gap-1.5 text-xs text-emerald-400/90 hover:text-emerald-300 transition-colors"
+            >
+              <Send className="size-3.5" />
+              {t.footer.credit}
+              <span className="font-mono code-ltr" dir="ltr">
+                t.me/TheMahdiDev
+              </span>
+            </a>
+            <a
+              href="https://github.com/TheMahdiDev"
+              target="_blank"
+              rel="noreferrer"
+              aria-label={t.footer.githubLabel}
+              className="inline-flex items-center gap-1.5 text-xs text-emerald-400/90 hover:text-emerald-300 transition-colors"
+            >
+              <Code2 className="size-3.5" />
+              <span className="font-mono code-ltr" dir="ltr">
+                github.com/TheMahdiDev
+              </span>
+            </a>
+            <a
+              href="https://themahdidev.vercel.app"
+              target="_blank"
+              rel="noreferrer"
+              aria-label={t.footer.websiteLabel}
+              className="inline-flex items-center gap-1.5 text-xs text-emerald-400/90 hover:text-emerald-300 transition-colors"
+            >
+              <Globe className="size-3.5" />
+              <span className="font-mono code-ltr" dir="ltr">
+                themahdidev.vercel.app
+              </span>
+            </a>
+          </div>
+          <p className="text-xs text-muted-foreground sm:ms-auto">{t.footer.copyright}</p>
         </div>
       </div>
     </footer>
